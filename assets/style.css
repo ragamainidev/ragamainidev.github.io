@@ -114,6 +114,14 @@ body{overflow-wrap:anywhere}
 .diagram-link:hover .diagram-action{text-decoration-thickness:2px}
 .essay-body .diagram-link+figcaption{margin-top:.25rem}
 
+/* Give article navigation the same touch space as the site navigation. */
+@media screen{
+  .article-header .back,.contents a{display:inline-flex;align-items:center;min-height:2.75rem}
+  .article-header .back{margin-block:-.75rem}
+  .contents li{margin-bottom:0}
+  .contents a{padding-block:.5rem}
+}
+
 /* Keep saved and printed essays focused on the reading. */
 @media print{
   body:has(article){--ink:#000;--muted:#333;--blue:#000;--rule:#bbb;color:var(--ink)}
