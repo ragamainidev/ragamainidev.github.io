@@ -121,6 +121,8 @@ body{overflow-wrap:anywhere}
   .contents li{margin-bottom:0}
   .contents a{padding-block:.5rem}
 }
+/* Let every contents link scroll into view in short reading windows. */
+@media screen and (max-height:32rem){.contents{position:static}}
 
 /* Keep saved and printed essays focused on the reading. */
 @media print{
