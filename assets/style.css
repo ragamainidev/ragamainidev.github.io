@@ -100,13 +100,20 @@ body{overflow-wrap:anywhere}
   .home .writing-layout{grid-template-columns:minmax(0,1fr);gap:2rem}
   .home .writing-previous{border-left:0;border-top:1px solid var(--rule);padding:2rem 0 0}
   .section,.archive-year{grid-template-columns:minmax(0,1fr);gap:1.5rem}
-  .article-layout{grid-template-columns:minmax(0,1fr);gap:2.5rem}
-  .contents{position:static;border-bottom:1px solid var(--rule);padding-bottom:1.25rem}
-  .contents ol{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
-  .contents li{margin:0}
   .decision-example dl{grid-template-columns:minmax(0,1fr);gap:1.25rem}
 }
 @container(max-width:11rem){h1,h2,h3{hyphens:auto}}
+
+/* Keep the reading measure comfortable before making room for a sidebar. */
+@media screen{
+  @container(max-width:58rem){
+    .article-layout{grid-template-columns:minmax(0,1fr);gap:2.5rem;max-width:72ch;margin-inline:auto}
+    .contents{position:static;border-bottom:1px solid var(--rule);padding-bottom:1.25rem}
+    .contents ol{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+    .contents li{margin:0}
+  }
+}
+
 
 /* Let readers open the original diagrams from the image or its label. */
 .essay-body .diagram-link{display:block;color:var(--blue);text-decoration:none}
