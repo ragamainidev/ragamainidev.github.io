@@ -89,6 +89,9 @@ body:not(.notfound-page) .topbar{padding-block:.75rem}
 .recovery-actions .recovery-primary:hover{text-decoration:underline}
 @media(max-width:400px){.recovery-actions{align-items:flex-start;flex-direction:column;gap:.5rem}}
 
+/* Make the homepage writing links easier to reach by touch. */
+@media screen{.home a.text-link{display:inline-flex;align-items:center;min-height:2.75rem}}
+
 /* Keep enlarged reading text within its available measure. */
 body{overflow-wrap:anywhere}
 .shell{container-type:inline-size;padding-inline:min(3.5rem,56px)}
