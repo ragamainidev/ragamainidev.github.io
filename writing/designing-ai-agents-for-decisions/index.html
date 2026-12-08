@@ -8,7 +8,7 @@
 
 <p>I'm particular about valuation, too. A manual V10 R8 isn't interchangeable with every R8 in a model's comparable-sales list. I want to understand which sales support the estimate, including the gearbox and generation. One early analysis assumed I could win an SF90 for $0. No one wins an SF90 for $0. I needed a maximum bid I could justify—and a way to interrogate the assumptions behind it.</p>
 
-<h2>What a scope change actually invalidates</h2>
+<h2 id="what-a-scope-change-actually-invalidates"><a class="section-link" href="#what-a-scope-change-actually-invalidates" title="Link to this section">What a scope change actually invalidates<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/></svg></a></h2>
 
 <p>Suppose an inspection reveals structural damage beyond the bodywork covered by a quote. The quote may remain authentic, and its price for the original work may still stand. What loses support is the inference that it covers the rebuild. That does not establish that the car is uneconomic; it establishes that the previous calculation no longer settles the question.</p>
 
@@ -20,7 +20,7 @@
 
 <p>That matters for the next version of my scope check. Keeping a verified gearbox specification while reopening repair economics sounds sensible. It requires a correct account of their dependencies. If that account omits a relationship, selective revision can preserve the very conclusion that should change. My coarse check sacrifices some usable review work in exchange for making fewer claims about what is independent. A more selective implementation would have to earn those claims; I haven't built that general reasoning system.</p>
 
-<h2>The investigation loop I built</h2>
+<h2 id="the-investigation-loop-i-built"><a class="section-link" href="#the-investigation-loop-i-built" title="Link to this section">The investigation loop I built<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/></svg></a></h2>
 
 <p>The coordinator receives a <a href="https://github.com/ragamainidev/paddock-ai/blob/c2b67a25b6ea33e45ff71bb1f69db1ee643b46a8/agent/lib/board.ts#L120-L175">compact packet</a> of buyer constraints, current decisions, open requirements, recent evidence, available investigations and remaining allowance. It chooses an investigation; an adapter performs the work; the application applies the result and derives what can happen next. Some investigations use an ordinary API, others image analysis or a research worker pursuing a bounded question.</p>
 
@@ -32,7 +32,7 @@
 
 <p>Interruption creates a different problem. A provider may have performed work before its result is saved. Paddock <a href="https://github.com/ragamainidev/paddock-ai/blob/c2b67a25b6ea33e45ff71bb1f69db1ee643b46a8/src/assessments/service.ts#L135-L165">conservatively consumes the reserved allowance for expired work</a>; those amounts are execution allowances, not measured invoices. Starting a new session preserves the lifetime budget, and a late result cannot restart an assessment the owner stopped. This is part of the implementation, even when the final recommendation looks like a single number.</p>
 
-<h2>Which question is worth asking next?</h2>
+<h2 id="which-question-is-worth-asking-next"><a class="section-link" href="#which-question-is-worth-asking-next" title="Link to this section">Which question is worth asking next?<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/></svg></a></h2>
 
 <p>If the auction has already passed the ceiling I could justify even with the cheapest repair in my estimate, narrowing that repair range won't rescue the deal under those assumptions. New market evidence might change the picture. More repair research could just cost money while giving me longer to talk myself into the car.</p>
 
